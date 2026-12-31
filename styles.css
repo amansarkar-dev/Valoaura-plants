@@ -51,6 +51,20 @@ a {
   top:-8px;
   right:-13px
 }
+.header-logo {
+  display:flex;
+  align-items:center;
+  flex-shrink:0;
+  line-height:0
+}
+.header-logo img {
+  display:block;
+  height:58px;
+  width:auto;
+  max-width:min(240px,46vw);
+  object-fit:contain;
+  object-position:left center
+}
 .site-header nav {
   display:flex;
   gap:42px;
@@ -466,6 +480,10 @@ h2 {
     height:76px;
     padding:0 6vw
   }
+  .header-logo img {
+    height:50px;
+    max-width:min(200px,42vw)
+  }
   .site-header nav {
     gap:21px;
     margin:0
@@ -534,6 +552,10 @@ h2 {
   .site-header {
     height:70px;
     padding:0 21px
+  }
+  .header-logo img {
+    height:40px;
+    max-width:min(168px,40vw)
   }
   .wordmark {
     font-size:13px
@@ -701,13 +723,12 @@ h2 {
   .site-footer {
     padding:22px 21px;
     min-height:110px;
-    display:grid;
-    grid-template-columns:1fr auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
     gap:12px
   }
   .site-footer p {
-    grid-column:1/-1;
-    grid-row:2;
     margin:0;
     font-size:8px
   }
