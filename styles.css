@@ -425,18 +425,16 @@ h2 {
 .button-light:hover {
   background:#deded0
 }
-.phone-placeholder {
-  font-size:10px;
-  color:#bbc3b8;
-  margin:17px 0 0;
-  letter-spacing:.03em
+.contact-actions {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:29px
 }
-.phone-placeholder span {
-  color:#f5f2e9
-}
-.phone-placeholder small {
-  font-size:9px;
-  color:#9eaa9c
+.contact-actions .button-light {
+  margin-top:0
 }
 .contact-flower {
   position:absolute;
@@ -692,8 +690,13 @@ h2 {
     top:10%;
     font-size:80px
   }
-  .phone-placeholder {
-    font-size:9px
+  .contact-actions {
+    flex-direction:column;
+    gap:12px
+  }
+  .contact-actions .button {
+    width:100%;
+    max-width:280px
   }
   .site-footer {
     padding:22px 21px;
